@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+openai
+pytesseract
+langchain
+faiss-cpu
+firebase-admin
+plotly
+python-dotenv
+pillow
